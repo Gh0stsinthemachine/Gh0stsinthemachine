@@ -20,15 +20,12 @@ Company site: [blackcloudllc.vercel.app](https://blackcloudllc.vercel.app)
 | exitPlan | AI home emergency planner. Walk through your home with your phone, get a personalized plan in ten minutes. Video never leaves the device. Preview at [exitplan.today](https://exitplan.today) |
 | Bindery | Document assistant for insurance agencies: retrieval over policy and coverage documents with cited answers |
 | Portfolio Intelligence | Personal portfolio and finance dashboard |
-| JobBot | Automated and AI-assisted job search across multiple applicant tracking systems |
 
 Product repositories are private. Ask if you need access.
 
 ## Public repositories
 
-- [cheat-codes](https://github.com/Gh0stsinthemachine/cheat-codes): a curated tips knowledge base for Claude Code, the web stack, and developer workflow
-- [trip-itinerary-template](https://github.com/Gh0stsinthemachine/trip-itinerary-template): no-build static itinerary and local guide site, deployable to Vercel
-- Client web builds: [af-auto-mechanic](https://github.com/Gh0stsinthemachine/af-auto-mechanic), [barefoot-water-gardens](https://github.com/Gh0stsinthemachine/barefoot-water-gardens), [1on1-ministries](https://github.com/Gh0stsinthemachine/1on1-ministries), [preform-sealants](https://github.com/Gh0stsinthemachine/preform-sealants), [maranatha-redesign](https://github.com/Gh0stsinthemachine/maranatha-redesign)
+- Client web builds: [barefoot-water-gardens](https://github.com/Gh0stsinthemachine/barefoot-water-gardens), [1on1-ministries](https://github.com/Gh0stsinthemachine/1on1-ministries), [preform-sealants](https://github.com/Gh0stsinthemachine/preform-sealants), [maranatha-redesign](https://github.com/Gh0stsinthemachine/maranatha-redesign)
 
 ## Services
 
